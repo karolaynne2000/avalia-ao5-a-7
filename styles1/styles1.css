@@ -1,0 +1,107 @@
+.BoxContainer1 {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+       margin-top: 50px;
+  margin-bottom: 80px;
+
+}
+
+
+.Box1 {
+  width: 80%;
+    height: 150px;
+    margin: 2px;
+        line-height: 50px;
+             align-content: center;
+   
+
+}
+
+.Box2 {
+  width: 70%;
+   height: 150px;
+    margin: 2px;
+        line-height: 50px;
+             align-content: center;
+        
+}
+.Box3 {
+  width: 70%;
+    height: 150px;
+    margin: 2px; 
+        line-height: 50px;
+             align-content: center;
+
+}
+
+#Box1 {
+  background-color: #2CC7FC;
+    color: white;
+    cursor: pointer;
+    order: 1;
+    text-align: center;
+
+  
+    
+    
+}
+#Box2 {
+  background-color: #F87449;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+
+}
+#Box3 {
+  background-color:#6B8CFB;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+    
+}
+#Box4 {
+  background-color: #D4C63C;
+    color: white;
+    cursor: pointer;
+        order: 2;
+    text-align: center;
+
+ 
+}
+#Box5 {
+  background-color: #C07AFB;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+
+}
+#Box6 {
+  background-color: #00E46F;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+
+}
+#Box7 {
+  background-color: #FCAA8B;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+
+}
+#Box8 {
+  background-color: #199fc0;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+
+}
+#Box9 {
+  background-color: #B7555A;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+}
+
